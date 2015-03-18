@@ -1,3 +1,3 @@
 Welcome to the java8 wiki!
 
-![uml diagram](http://www.ukoln.ac.uk/qa-focus/documents/case-studies/case-study-03/qa-uml)
+![UML](http://www.infoescola.com/wp-content/uploads/2010/03/DiagramasdaUML.jpg)
